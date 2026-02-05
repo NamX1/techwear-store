@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #18181b;
+  --color-neon: #ccff00;
+}
+
+/* Hide Scrollbar tapi tetap bisa scroll */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+body {
+  @apply bg-zinc-950 text-white antialiased;
+  font-family: system-ui, -apple-system, sans-serif;
+}
